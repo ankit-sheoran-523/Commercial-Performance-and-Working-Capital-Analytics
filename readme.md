@@ -17,7 +17,6 @@ Before building any visuals, the raw dataset was refactored into a **12-table mu
   * Configured role-playing dates (`USERELATIONSHIP`) to track 5 order-to-cash milestones (Order, Ship, Delivery, Invoice, Pay Date).
   * Implemented **Region-level Row-Level Security (RLS)** on `dim_customer[region]`.
 
-*Add your model screenshots here:*
 
 ```markdown
 ![Raw Model Before](images/model_before.png)
