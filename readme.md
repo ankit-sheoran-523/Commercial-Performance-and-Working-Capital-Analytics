@@ -1,4 +1,4 @@
-# Commercial Performance & Working Capital Analytics (Power BI)
+# Commercial Performance & Working Capital Analytics
 
 ## Overview
 
