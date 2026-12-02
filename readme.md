@@ -18,10 +18,10 @@ Before building any visuals, the raw dataset was refactored into a **12-table mu
   * Implemented **Region-level Row-Level Security (RLS)** on `dim_customer[region]`.
 
 
-```markdown
+
 ![Raw Model Before](images/model_before.png)
 ![Cleaned Model After](images/model_after.png)
-```
+
 
 ## 2. Key Analytical Decisions
 
