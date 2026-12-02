@@ -79,19 +79,19 @@ CALCULATE(
 
 ### Page 1: Executive Commercial Overview
 Tracks Net Revenue, YoY %, Gross Margin, and Average Order Value alongside Monthly Net Revenue vs. Target, regional performance, and top/bottom accounts.
-`![Executive Overview](images/page1_executive.png)`
+![Executive Overview](images/page1_executive.png)
 
 ### Page 2: Campaign & Promoted-SKU Performance
 Compares channel budgets against actual spend, tracks CTR and CPC, and evaluates campaign spend alongside promoted-SKU sales, margin, and stock levels.
-`![Campaign Performance](images/page2_campaign.png)`
+![Campaign Performance](images/page2_campaign.png)
 
 ### Page 3: Product Margin & Inventory Health
 Identifies high/low-margin categories via a Portfolio Quadrant scatter plot, compares monthly stock snapshots against units sold, and lists supplier/SKU stock coverage (`Months of Supply`).
-`![Product & Inventory](images/page3_inventory.png)`
+![Product & Inventory](images/page3_inventory.png)
 
 ### Page 4: Order-to-Cash & Account Risk
 Breaks down monthly fulfillment stage durations, compares collection speed across payment terms (`Prepaid`, `Net 15`, `Net 30`, `Net 60`), tracks orders placed vs. paid, and flags unpaid orders by Account Manager and Customer.
-`![Order-to-Cash & AR](images/page4_o2c.png)`
+![Order-to-Cash & AR](images/page4_o2c.png)
 
 ## 5. Repository Structure
 
